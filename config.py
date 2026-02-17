@@ -9,13 +9,13 @@ def get_env_or_default(env_key, default, transform=lambda x: x):
     return transform(value) if value is not None else default
 
 # Bot Configuration
-API_ID = get_env_or_default("API_ID", 123456, int)  # Replace with your actual API ID
-API_HASH = get_env_or_default("API_HASH", "your_api_hash_here")
-BOT_TOKEN = get_env_or_default("BOT_TOKEN", "your_bot_token_here")
-OWNER_IDS = get_env_or_default("OWNER_IDS", "123456789", lambda x: list(map(int, x.split(','))))
+API_ID = get_env_or_default("API_ID", 35944528, int)  # Replace with your actual API ID
+API_HASH = get_env_or_default("API_HASH", "67754b8c8c0c459831a117030eb6faf5")
+BOT_TOKEN = get_env_or_default("BOT_TOKEN", "8490187196:AAG3MQgUMdS5hK50ax7EFOs-uhX8ItnU7Ys")
+OWNER_IDS = get_env_or_default("OWNER_IDS", "7857957075", lambda x: list(map(int, x.split(','))))
 MONGO_URL = get_env_or_default("MONGO_URL", "mongodb://localhost:27017")
-UPDATE_CHANNEL_URL = get_env_or_default("UPDATE_CHANNEL_URL", "https://t.me/your_channel")
-DEVELOPER_USER_ID = get_env_or_default("DEVELOPER_USER_ID", 123456789, int)
+UPDATE_CHANNEL_URL = get_env_or_default("UPDATE_CHANNEL_URL", "https://t.me/gadgetpremiumzone")
+DEVELOPER_USER_ID = get_env_or_default("DEVELOPER_USER_ID", 7857957075, int)
 START_MSG_PHOTO = get_env_or_default("START_MSG_PHOTO", "https://example.com/start.jpg")
 
 # Command Prefixes
@@ -45,3 +45,4 @@ AUDIO_QUALITY_OPTIONS = {
     "256kbps": {"label": "256kbps (High)", "bitrate": "256"},
     "128kbps": {"label": "128kbps (Medium)", "bitrate": "128"}
 }
+
